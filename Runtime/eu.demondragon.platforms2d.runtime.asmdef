@@ -1,0 +1,18 @@
+{
+	"name": "eu.demondragon.platforms2d.runtime",
+	"rootNamespace": "DemonDragon.Platforms2D",
+	"references": [
+		"Unity.Splines",
+		"Unity.2D.SpriteShape.Runtime",
+		"Unity.Mathematics"
+	],
+	"includePlatforms": [],
+	"excludePlatforms": [],
+	"allowUnsafeCode": false,
+	"overrideReferences": false,
+	"precompiledReferences": [],
+	"autoReferenced": true,
+	"defineConstraints": [],
+	"versionDefines": [],
+	"noEngineReferences": false
+}

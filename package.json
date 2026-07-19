@@ -1,0 +1,26 @@
+{
+  "name": "eu.demondragon.platforms2d",
+  "version": "1.0.0",
+  "displayName": "Demondragon Platforms2D",
+  "description": "2D moving platform system for Unity: spline-driven elevators with stop points, speed ramps and UnityEvents, multi-platform paternoster mode, scene-view stop point editing, a GameObject menu generator and spline-to-SpriteShape path visualization.",
+  "unity": "6000.0",
+  "type": "library",
+  "keywords": [
+    "2d",
+    "platform",
+    "elevator",
+    "moving platform",
+    "paternoster",
+    "spline"
+  ],
+  "author": {
+    "name": "DemonDragon",
+    "url": "https://github.com/jardaczk"
+  },
+  "dependencies": {
+    "com.unity.splines": "2.8.4",
+    "com.unity.2d.spriteshape": "14.0.1",
+    "com.unity.mathematics": "1.3.3",
+    "com.unity.modules.physics2d": "1.0.0"
+  }
+}

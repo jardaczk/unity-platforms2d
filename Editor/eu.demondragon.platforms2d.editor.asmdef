@@ -1,0 +1,22 @@
+{
+	"name": "eu.demondragon.platforms2d.editor",
+	"rootNamespace": "DemonDragon.Platforms2D.Editor",
+	"references": [
+		"eu.demondragon.platforms2d.runtime",
+		"Unity.Splines",
+		"Unity.Splines.Editor",
+		"Unity.2D.SpriteShape.Runtime",
+		"Unity.Mathematics"
+	],
+	"includePlatforms": [
+		"Editor"
+	],
+	"excludePlatforms": [],
+	"allowUnsafeCode": false,
+	"overrideReferences": false,
+	"precompiledReferences": [],
+	"autoReferenced": true,
+	"defineConstraints": [],
+	"versionDefines": [],
+	"noEngineReferences": false
+}
