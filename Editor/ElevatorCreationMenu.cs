@@ -10,6 +10,24 @@ namespace DemonDragon.Platforms2D.Editor
 	{
 		const string DefaultProfileName = "ElevatorPathDefault";
 
+		/// <summary>
+		/// Generated objects go to the "Platforms" layer so they follow the project's
+		/// collision matrix; falls back to Default when the project has no such layer.
+		/// </summary>
+		internal static int ResolvePlatformsLayer()
+		{
+			int layer = LayerMask.NameToLayer("Platform");
+			if (layer < 0) layer = LayerMask.NameToLayer("Platforms");
+			return layer >= 0 ? layer : 0;
+		}
+
+		internal static void SetLayerRecursively(GameObject go, int layer)
+		{
+			go.layer = layer;
+			foreach (Transform child in go.transform)
+				SetLayerRecursively(child.gameObject, layer);
+		}
+
 		[MenuItem("GameObject/2D Object/Elevator", false, 10)]
 		static void CreateElevator(MenuCommand command)
 		{
@@ -43,6 +61,7 @@ namespace DemonDragon.Platforms2D.Editor
 
 			elevator.DebugUpdate(); // places the platform onto the spline start
 
+			SetLayerRecursively(root, ResolvePlatformsLayer());
 			Undo.RegisterCreatedObjectUndo(root, "Create Elevator");
 			Selection.activeGameObject = root;
 		}

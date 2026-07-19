@@ -76,6 +76,7 @@ namespace DemonDragon.Platforms2D.Editor
 
 		static void Finish(GameObject go, MenuCommand command, string undoName)
 		{
+			ElevatorCreationMenu.SetLayerRecursively(go, ElevatorCreationMenu.ResolvePlatformsLayer());
 			GameObjectUtility.SetParentAndAlign(go, command.context as GameObject);
 			if (command.context == null)
 			{
