@@ -13,9 +13,13 @@
   - `OnStopPointReached`, `OnDeparted`, `OnEndReached` UnityEvents — wire up doors, sounds and switches without code
   - state machine (`Idle` / `Moving` / `Waiting`) and `SpeedM` / `SignedSpeedM` for VFX
 - **Paternoster mode** — multiple `ElevatorPlatform` cabins on one path with fixed offsets that wrap around in `Loop` mode; offsets editable inline in the Platforms list with live scene preview.
+- **FloatingPlatform** — hovering platform bobbing around its anchor (per-axis amplitude, period, phase shift).
+- **FallingPlatform** — crumbles when something lands on top: shakes, drops under gravity and optionally respawns; `Crumble()`/`Respawn()` API and `OnShakeStarted`/`OnFell`/`OnRespawned` events.
+- **ConveyorBelt2D** — accelerates dynamic rigidbodies resting on the surface along its local +X (rotate for slopes, negative speed to reverse).
+- **SwingPlatform** — deterministic pendulum arc around a pivot with optional platform tilt; edit-mode preview and arc gizmo.
 - **ElevatorWheelRotator** — decorative gear/wheel rotation driven by elevator speed and direction.
 - **SplineToSpriteShapeConvertor** — mirrors a spline into a SpriteShape for path visualization (rails, chains) with optional live auto-update.
-- **GameObject > 2D Object > Elevator** menu — generates a ready-to-run elevator from built-in primitives: spline, platform (kinematic Rigidbody2D + PlatformEffector2D) and SpriteShape path visualization. Restyle it with your own sprites and save it as a prefab.
+- **GameObject > 2D Object menu** — generators for Elevator, Floating Platform, Falling Platform, Conveyor Belt and Swing Platform build ready-to-run objects from built-in primitives. Restyle them with your own sprites and save as prefabs.
 - Custom inspector with edit-mode preview slider, spline edit toggle, platform management buttons and validation warnings.
 
 ## Installation
